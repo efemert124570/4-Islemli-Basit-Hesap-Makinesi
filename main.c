@@ -45,7 +45,9 @@ scanf("%d",&sayi2);
 sonuc=sayi1/sayi2;
 printf("Sonuc = %d",sonuc);
 break;
-
+case 5:
+printf("Programdan Cikiliyor");
+break;
 }
 
 
