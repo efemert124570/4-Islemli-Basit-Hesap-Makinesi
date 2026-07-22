@@ -9,7 +9,11 @@ printf("2-Cıkarma\n");
 printf("3-Carpma\n");
 printf("4-Bolme\n");
 printf("5-Cikis\n");
-if(islem==1||2||3||4){
+printf("Lutfen Bir Sayi Giriniz: ");
+scanf("%d",&islem);
+
+
+if(islem==1||islem==2||islem==3||islem==4){
   printf("Lutfen Birinci Sayiyi Giriniz: ");
   scanf("%d",&sayi1);
   printf("Lutfen İkinci Sayiyi Giriniz: ");
@@ -17,39 +21,20 @@ if(islem==1||2||3||4){
 };
 
 
-
-printf("Lutfen Bir Sayi Giriniz: ");
-scanf("%d",&islem);
 switch(islem){
 case 1:
-printf("Lutfen Birinci Sayiyi Giriniz: ");
-scanf("%d",&sayi1);
-printf("Lutfen İkinci Sayiyi Giriniz: ");
-scanf("%d",&sayi2);
 sonuc=sayi1+sayi2;
 printf("Sonuc = %d",sonuc);
 break;
 case 2:
-printf("Lutfen Birinci Sayiyi Giriniz: ");
-scanf("%d",&sayi1);
-printf("Lutfen İkinci Sayiyi Giriniz: ");
-scanf("%d",&sayi2);
 sonuc=sayi1-sayi2;
 printf("Sonuc = %d",sonuc);
 break;
-case 3:printf("Lutfen Birinci Sayiyi Giriniz: ");
-scanf("%d",&sayi1);
-printf("Lutfen İkinci  Sayiyi Giriniz: ");
-scanf("%d",&sayi2);
-
+case 3:
 sonuc=sayi1*sayi2;
 printf("Sonuc = %d",sonuc);
 break;
 case 4:
-printf("Lutfen Birinci Sayiyi Giriniz: ");
-scanf("%d",&sayi1);
-printf("Lutfen İkinci Sayiyi Giriniz: ");
-scanf("%d",&sayi2);
 sonuc=sayi1/sayi2;
 printf("Sonuc = %d",sonuc);
 break;
