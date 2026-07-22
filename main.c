@@ -20,6 +20,7 @@ printf("Lutfen İkinci Sayiyi Giriniz: ");
 scanf("%d",&sayi2);
 sonuc=sayi1+sayi2;
 printf("Sonuc = %d",sonuc);
+break;
 case 2:
 printf("Lutfen Birinci Sayiyi Giriniz: ");
 scanf("%d",&sayi1);
@@ -27,6 +28,16 @@ printf("Lutfen İkinci Sayiyi Giriniz: ");
 scanf("%d",&sayi2);
 sonuc=sayi1-sayi2;
 printf("Sonuc = %d",sonuc);
+break;
+case 3:printf("Lutfen Birinci Sayiyi Giriniz: ");
+scanf("%d",&sayi1);
+printf("Lutfen İkinci  Sayiyi Giriniz: ");
+scanf("%d",&sayi2);
+
+sonuc=sayi1*sayi2;
+printf("Sonuc = %d",sonuc);
+break;
+
 }
 
 
