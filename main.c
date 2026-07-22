@@ -1,19 +1,22 @@
 #include <stdio.h>
 
 int main() {
-	int sayi1,sayi2,sonuc,islem;
-
+	//Değişkenlerimiz
+  int sayi1,sayi2,sonuc,islem;
+//İşlem seçme menüsü
 	printf("Temel Hesap Makinesi Programi\n");
 	printf("1-Toplama\n");
 	printf("2-Cıkarma\n");
 	printf("3-Carpma\n");
 	printf("4-Bolme\n");
 	printf("5-Cikis\n");
-	printf("Lutfen Bir Sayi Giriniz: ");
+	//İşlem tercih edeceğimiz yer
+  printf("Lutfen Bir Sayi Giriniz: ");
 	scanf("%d",&islem);
 
 
-	if(islem==1||islem==2||islem==3||islem==4) {
+	//Eger islemlerden toplama,çıkarma,çarpma ya da bölme seçmiş isek bize sayıları soracak yer 
+  if(islem==1||islem==2||islem==3||islem==4) {
 		printf("Lutfen Birinci Sayiyi Giriniz: ");
 		scanf("%d",&sayi1);
 		printf("Lutfen İkinci Sayiyi Giriniz: ");
@@ -23,31 +26,37 @@ int main() {
 
 	switch(islem) {
 	case 1:
-		sonuc=sayi1+sayi2;
+	//Toplama işlemini yapıp yazdıracak yer	
+  sonuc=sayi1+sayi2;
 		printf("Sonuc = %d",sonuc);
 		break;
 	case 2:
-		sonuc=sayi1-sayi2;
+	//Çıkarma 	işlemini yapıp yazdıracak yer
+  sonuc=sayi1-sayi2;
 		printf("Sonuc = %d",sonuc);
 		break;
 	case 3:
-		sonuc=sayi1*sayi2;
+	//Çarpma işlemini yapıp yazdıracak yer	
+  sonuc=sayi1*sayi2;
 		printf("Sonuc = %d",sonuc);
 		break;
 	case 4:
-		sonuc=sayi1/sayi2;
+	// Bölme islemini yapıp yazdıracak yer
+  sonuc=sayi1/sayi2;
 		printf("Sonuc = %d",sonuc);
 		break;
 	case 5:
-		printf("Programdan Cikiliyor");
+	//Eğer çıkışı seçersek programdan çıkmamızı sağlayan yer
+  printf("Programdan Cikiliyor");
 		break;
 	default:
-		printf("Yanlis Veya Hatali Sayi Girisi Yaptiniz\n");
+	//Hatalı sayı girişi yapar isek programdan çıkmamızı sağlayacak yer
+  printf("Hatali Sayi Girisi Yaptiniz\n");
 		printf("Programdan Cikiliyor");
 		break;
 	}
 
 
-
+//Eğer basarıyla derlenirse bize 0 döndürecek yer 
 	return 0;
 }
