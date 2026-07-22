@@ -48,6 +48,10 @@ break;
 case 5:
 printf("Programdan Cikiliyor");
 break;
+case default:
+printf("Yanlis Veya Hatali Sayi Girisi Yaptiniz\n");
+printf("Programdan Cikiliyor");
+break;
 }
 
 
