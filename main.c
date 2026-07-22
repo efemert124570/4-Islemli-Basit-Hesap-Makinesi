@@ -9,6 +9,14 @@ printf("2-Cıkarma\n");
 printf("3-Carpma\n");
 printf("4-Bolme\n");
 printf("5-Cikis\n");
+if(islem==1||2||3||4){
+  printf("Lutfen Birinci Sayiyi Giriniz: ");
+  scanf("%d",&sayi1);
+  printf("Lutfen İkinci Sayiyi Giriniz: ");
+  scanf("%d",&sayi2);
+};
+
+
 
 printf("Lutfen Bir Sayi Giriniz: ");
 scanf("%d",&islem);
