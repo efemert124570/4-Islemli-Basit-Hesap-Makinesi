@@ -1,15 +1,21 @@
 #include <stdio.h>
-
-int main() {
-	//Değişkenlerimiz
-  int sayi1,sayi2,sonuc,islem;
-//İşlem seçme menüsü
+//Bilgi menümüzü yazdıracak yer
+void bilgi_menusu(){
+	//İşlem seçme menüsü
 	printf("Temel Hesap Makinesi Programi\n");
 	printf("1-Toplama\n");
 	printf("2-Cıkarma\n");
 	printf("3-Carpma\n");
 	printf("4-Bolme\n");
 	printf("5-Cikis\n");
+}
+
+
+int main() {
+	//Değişkenlerimiz
+  int sayi1,sayi2,sonuc,islem;
+//Yukarıda tanımladığımız fonksiyonu yazdıran yer	
+  bilgi_menusu();
 	//İşlem tercih edeceğimiz yer
   printf("Lutfen Bir Sayi Giriniz: ");
 	scanf("%d",&islem);
