@@ -13,7 +13,8 @@ void bilgi_menusu(){
 
 int main() {
 	//Değişkenlerimiz
-  int sayi1,sayi2,sonuc,islem;
+  int islem;
+  float sayi1,sayi2,sonuc;
 //Yukarıda tanımladığımız fonksiyonu yazdıran yer	
   bilgi_menusu();
 	//İşlem tercih edeceğimiz yer
@@ -24,9 +25,9 @@ int main() {
 	//Eger islemlerden toplama,çıkarma,çarpma ya da bölme seçmiş isek bize sayıları soracak yer 
   if(islem==1||islem==2||islem==3||islem==4) {
 		printf("Lutfen Birinci Sayiyi Giriniz: ");
-		scanf("%d",&sayi1);
+		scanf("%f",&sayi1);
 		printf("Lutfen İkinci Sayiyi Giriniz: ");
-		scanf("%d",&sayi2);
+		scanf("%f",&sayi2);
 	};
 	if(islem==4&&sayi2==0)
 	{
@@ -34,7 +35,7 @@ int main() {
 		{
 			printf("İkinci Sayi 0 Olamaz\n");
 			printf("Lutfen 0 Disinda Bir Sayi Giriniz: ");
-			scanf("%d",&sayi2);
+			scanf("%f",&sayi2);
 		}
 		
 	}
@@ -43,22 +44,22 @@ int main() {
 	case 1:
 	//Toplama işlemini yapıp yazdıracak yer	
   sonuc=sayi1+sayi2;
-		printf("Sonuc = %d",sonuc);
+		printf("Sonuc = %.2f",sonuc);
 		break;
 	case 2:
 	//Çıkarma 	işlemini yapıp yazdıracak yer
   sonuc=sayi1-sayi2;
-		printf("Sonuc = %d",sonuc);
+		printf("Sonuc = %.2f",sonuc);
 		break;
 	case 3:
 	//Çarpma işlemini yapıp yazdıracak yer	
   sonuc=sayi1*sayi2;
-		printf("Sonuc = %d",sonuc);
+		printf("Sonuc = %.2f",sonuc);
 		break;
 	case 4:
 	// Bölme islemini yapıp yazdıracak yer
   sonuc=sayi1/sayi2;
-		printf("Sonuc = %d",sonuc);
+		printf("Sonuc = %.2f",sonuc);
 		break;
 	case 5:
 	//Eğer çıkışı seçersek programdan çıkmamızı sağlayan yer
