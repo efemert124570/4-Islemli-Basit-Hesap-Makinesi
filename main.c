@@ -1,5 +1,5 @@
 #include <stdio.h>
-//Bilgi menümüzü yazdıracak yer
+//Bilgi menümüzü yazdıracak fonksiyon
 void bilgi_menusu(){
 	//İşlem seçme menüsü
 	printf("Temel Hesap Makinesi Programi\n");
@@ -28,7 +28,16 @@ int main() {
 		printf("Lutfen İkinci Sayiyi Giriniz: ");
 		scanf("%d",&sayi2);
 	};
-
+	if(islem==4&&sayi2==0)
+	{
+		while (sayi2==0)
+		{
+			printf("İkinci Sayi 0 Olamaz\n");
+			printf("Lutfen 0 Disinda Bir Sayi Giriniz: ");
+			scanf("%d",&sayi2);
+		}
+		
+	}
 
 	switch(islem) {
 	case 1:
