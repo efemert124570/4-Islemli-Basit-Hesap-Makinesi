@@ -24,7 +24,7 @@ float bolme(float sayi1,float sayi2){
 int main() {
 	//Değişkenlerimiz
 	int islem;
-	float sayi1,sayi2,sonuc;
+	float sayi1,sayi2;
 	//Yukarıda tanımladığımız fonksiyonu yazdıran yer
 	bilgi_menusu();
 	//İşlem tercih edeceğimiz yer
