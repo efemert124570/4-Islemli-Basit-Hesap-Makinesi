@@ -25,6 +25,12 @@ Bu proje, kullanıcıların toplama, çıkarma, çarpma ve bölme işlemlerini k
 ```bash
 gcc main.c
 ```
+
+## Çalıştırma
+
+```bash
+./a.out
+```
 ## Katkıda Bulunma
 -Repoyu forklayın
 
