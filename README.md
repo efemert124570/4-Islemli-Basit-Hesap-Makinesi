@@ -25,7 +25,7 @@ Bu proje, kullanıcıların toplama, çıkarma, çarpma ve bölme işlemlerini k
 ```bash
 gcc main.c
 ```
-
+- Sadece Linuxta denenmiştir
 ## Çalıştırma
 
 ```bash
