@@ -11,7 +11,9 @@ void bilgi_menusu(){
 }
 float topla(float sayi1,float sayi2){
 return sayi1+sayi2;}
-
+float cıkar(float sayi1,float sayi2){
+return sayi1-sayi2;	
+}
 int main() {
 	//Değişkenlerimiz
   int islem;
@@ -50,7 +52,7 @@ int main() {
 	case 2:
 	//Çıkarma 	işlemini yapıp yazdıracak yer
   sonuc=sayi1-sayi2;
-		printf("Sonuc = %.2f",sonuc);
+		printf("Sonuc = %.2f",cıkar(sayi1,sayi2));
 		break;
 	case 3:
 	//Çarpma işlemini yapıp yazdıracak yer	
