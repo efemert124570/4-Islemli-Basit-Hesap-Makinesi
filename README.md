@@ -10,6 +10,12 @@ Bu proje, kullanıcıların toplama, çıkarma, çarpma ve bölme işlemlerini k
 -  Bölme
 - Programdan Çıkabilme
 - Eğer Yanlış Yazarsa Programı Kapatma
+
+##  İstek
+- Proje için herhangi bir isteğiniz olursa istek etiketiyle issue açabilirsiniz
+- Eğer istek etiketiyle var ise ve sizde ona katılıyorsanız yorum yapabilirsiniz.
+-  Genel isteklerini buraya yazabilirsiniz şeklinde  aktif issue var ise onun altına yazmanız daha iyi olur 
+ 
  ##  Kullanılan Yazılım Dili
 
 - C  Dili
