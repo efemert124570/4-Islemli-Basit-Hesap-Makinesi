@@ -18,6 +18,10 @@ float carpma(float sayi1,float sayi2)
 {
 	return sayi1*sayi2;
 }
+float bolme(float sayi1,float sayi2)
+{
+return sayi1/sayi2;
+}
 int main() {
 	//Değişkenlerimiz
   int islem;
@@ -61,9 +65,8 @@ int main() {
   		printf("Sonuc = %.2f",carpma(sayi1,sayi2));
 		break;
 	case 4:
-	// Bölme islemini yapıp yazdıracak yer
-  sonuc=sayi1/sayi2;
-		printf("Sonuc = %.2f",sonuc);
+	// Bölme islemini fonksiyona gönderip sonucu ekrana yazdıracak yer 
+  		printf("Sonuc = %.2f",bolme(sayi1,sayi2));
 		break;
 	case 5:
 	//Eğer çıkışı seçersek programdan çıkmamızı sağlayan yer
