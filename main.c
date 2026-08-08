@@ -14,6 +14,10 @@ return sayi1+sayi2;}
 float cıkar(float sayi1,float sayi2){
 return sayi1-sayi2;	
 }
+float carpma(float sayi1,float sayi2)
+{
+	return sayi1*sayi2;
+}
 int main() {
 	//Değişkenlerimiz
   int islem;
@@ -45,19 +49,16 @@ int main() {
 
 	switch(islem) {
 	case 1:
-	//Toplama işlemini yapıp yazdıracak yer	
- //sonuc=topla(sayi1,sayi2);
+	//Toplama işlemini fonksiyona gönderip sonucu yazdıran yer	
 		printf("Sonuc = %.2f",topla(sayi1,sayi2));
 		break;
 	case 2:
-	//Çıkarma 	işlemini yapıp yazdıracak yer
-  sonuc=sayi1-sayi2;
-		printf("Sonuc = %.2f",cıkar(sayi1,sayi2));
+	//Çıkarma islemini fonksiyona gönderip sonucu yazdıran yer
+  		printf("Sonuc = %.2f",cıkar(sayi1,sayi2));
 		break;
 	case 3:
-	//Çarpma işlemini yapıp yazdıracak yer	
-  sonuc=sayi1*sayi2;
-		printf("Sonuc = %.2f",sonuc);
+	//Çarpma işlemini fonksiyona gönderip sonucu ekrana yazdıran yer
+  		printf("Sonuc = %.2f",carpma(sayi1,sayi2));
 		break;
 	case 4:
 	// Bölme islemini yapıp yazdıracak yer
